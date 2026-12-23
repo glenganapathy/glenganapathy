@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="https://i.giphy.com/media/YnexM9LwlwGu4Z1QnS/giphy-downsized.gif" alt="Animated neural network" width="100%" height="220">
+</p>
 <h1 align="center">Hi 👋, I'm Glen</h1>
 
 <p align="center">
