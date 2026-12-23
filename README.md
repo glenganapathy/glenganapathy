@@ -4,19 +4,37 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=FF7A5C&center=true&vCenter=true&width=600&lines=I+build+AI+agents;I+teach+computers+to+see;I+ship+models+to+the+cloud" alt="I build AI agents, teach computers to see and ship models to the cloud">
 </p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" title="Python" width="42" height="42">&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" alt="PyTorch" title="PyTorch" width="42" height="42">&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg" alt="TensorFlow" title="TensorFlow" width="42" height="42">&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg" alt="OpenCV" title="OpenCV" width="42" height="42">&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/googlecloud/googlecloud-original.svg" alt="Google Cloud" title="Google Cloud" width="42" height="42">&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="FastAPI" title="FastAPI" width="42" height="42">&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" title="MongoDB" width="42" height="42">&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" title="Java" width="42" height="42">&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" title="C++" width="42" height="42">
-</p>
+I like building AI that does something useful: agents that work through a problem step by step, apps that understand what's in a photo, and the backend that keeps it all running.
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/pm-ganapathy/"><b>LinkedIn</b></a> &nbsp;•&nbsp;
-  <a href="mailto:glenganapathy@gmail.com"><b>Email</b></a>
-</p>
+### 🧠 What I'm into
+
+- 🤖 **AI agents:** getting several agents to plan, use tools and check each other's work
+- 👁️ **Computer vision:** teaching models to make sense of photos and live video
+- ☁️ **Cloud and MLOps:** taking a model from a notebook to something people can use
+- 🌐 **Distributed systems:** what happens when one machine isn't enough
+
+### ⚙️ How I build
+
+- Start with a simple baseline, then make every extra piece earn its place
+- Test on data the model has never seen
+- Write down where it fails, not just where it works
+
+### 🛠️ My toolbox
+
+| Area | Tools |
+| --- | --- |
+| **Languages** | Python, Java, C, C++ |
+| **AI and ML** | PyTorch, TensorFlow, scikit-learn, OpenCV, Google ADK |
+| **Backend** | FastAPI, Flask, Django |
+| **Cloud** | Google Cloud, Cloud Run, Cloud Build, CI/CD |
+| **Data** | MySQL, MongoDB, SQLite |
+
+### 💬 Let's talk
+
+Ask me about AI agents, computer vision, or why your model did great until it met real data.
+
+[**LinkedIn**](https://www.linkedin.com/in/pm-ganapathy/) &nbsp;•&nbsp; [**Email**](mailto:glenganapathy@gmail.com)
+
+---
+
+<p align="center"><i>My projects are pinned below 👇</i></p>
