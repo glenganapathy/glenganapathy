@@ -15,13 +15,13 @@ I like building AI that does something useful: agents that work through a proble
 
 ### 🛠️ My toolbox
 
-| Area | Tools |
-| --- | --- |
-| **Languages** | Python, Java, C, C++ |
-| **AI and ML** | PyTorch, TensorFlow, scikit-learn, OpenCV, Google ADK |
-| **Backend** | FastAPI, Flask, Django |
-| **Cloud** | Google Cloud, Cloud Run, Cloud Build, CI/CD |
-| **Data** | MySQL, MongoDB, SQLite |
+| Area | | Tools |
+| --- | --- | --- |
+| **Languages** | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="" width="36" height="36"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="" width="36" height="36"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="" width="36" height="36"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="" width="36" height="36"> | Python, Java, C, C++ |
+| **AI and ML** | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" alt="" width="36" height="36"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg" alt="" width="36" height="36"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg" alt="" width="36" height="36"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg" alt="" width="36" height="36"> | PyTorch, TensorFlow, scikit-learn, OpenCV, Google ADK |
+| **Backend and cloud** | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="" width="36" height="36"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/googlecloud/googlecloud-original.svg" alt="" width="36" height="36"> | FastAPI, Flask, Django, Google Cloud, CI/CD |
+| **Data** | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="" width="36" height="36"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="" width="36" height="36"> | MySQL, MongoDB, SQLite |
+| **Everyday** | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="" width="36" height="36"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="" width="36" height="36"> | Git, Linux |
 
 ### 💬 Let's talk
 
