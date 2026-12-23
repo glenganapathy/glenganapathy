@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Ganapathy</h1>
+<h1 align="center">Hi 👋, I'm Glen</h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=FF7A5C&center=true&vCenter=true&width=600&lines=I+build+AI+agents;I+teach+computers+to+see;I+ship+models+to+the+cloud" alt="I build AI agents, teach computers to see and ship models to the cloud">
