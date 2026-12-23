@@ -26,12 +26,5 @@ I like building AI that does something useful: agents that work through a proble
 | **Data** | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="" width="36" height="36"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="" width="36" height="36"> | MySQL, MongoDB, SQLite |
 | **Everyday** | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="" width="36" height="36"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="" width="36" height="36"> | Git, Linux |
 
-### 💬 Let's talk
-
-Ask me about AI agents, computer vision, or why your model did great until it met real data.
-
-[**LinkedIn**](https://www.linkedin.com/in/pm-ganapathy/) &nbsp;•&nbsp; [**Email**](mailto:glenganapathy@gmail.com)
-
----
 
 <p align="center"><i>My projects are pinned below 👇</i></p>
