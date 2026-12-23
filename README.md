@@ -11,13 +11,7 @@ I like building AI that does something useful: agents that work through a proble
 - 🤖 **AI agents:** getting several agents to plan, use tools and check each other's work
 - 👁️ **Computer vision:** teaching models to make sense of photos and live video
 - ☁️ **Cloud and MLOps:** taking a model from a notebook to something people can use
-- 🌐 **Distributed systems:** what happens when one machine isn't enough
 
-### ⚙️ How I build
-
-- Start with a simple baseline, then make every extra piece earn its place
-- Test on data the model has never seen
-- Write down where it fails, not just where it works
 
 ### 🛠️ My toolbox
 
